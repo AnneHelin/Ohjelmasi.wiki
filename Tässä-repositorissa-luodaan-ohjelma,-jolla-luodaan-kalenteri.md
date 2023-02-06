@@ -1,0 +1,1 @@
+Kalenterin sovelluksen luonti. Joka päiväisten asioiden hallintaan
