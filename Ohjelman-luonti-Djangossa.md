@@ -12,13 +12,13 @@
 django-admin startproject ohjelmasi
 python manage.py startapp esim kalenteri
 python manage.py migrate
-python mana.py createsuperuser
+python manage.py createsuperuser
 käyttäjä: `anne`
 salasana: `kissa`
 Valittaa liian lyhyestä salasanasta, mutta vastaa `y`
 python manage.py/runserver
 
-
+Paina Ctrl + hiirien nappi, pääset Django-projektin aloitussivulle .
 
 
 
