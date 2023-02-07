@@ -12,7 +12,7 @@
 *  Kirjoita terminaaliin (tarkista, että rivin alussa lukee vihreällä venv) 
 *  rivillä lukee esim: (venv) PS C:\Users\HelinAnne\Documents\Github\Ohjelmasi> jatka riviä kirjoittamalla `pip install django` ja paina enter 
 *  Luo ohjelmistopuuhun kansiot: (tässä tapauksessa; kalenteri ja ohjelmasi. Uusi kansio löytyy projetin nimen(kokonaan isolla) vierestä.
-django-admin startproject ohjelmasi
+django-admin startproject esim ohjelmasi
 python manage.py startapp esim kalenteri
 python manage.py migrate
 python manage.py createsuperuser
