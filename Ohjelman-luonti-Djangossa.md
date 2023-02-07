@@ -11,7 +11,7 @@
 *  Avaa Terminaali: Yläpalkki Terminal -> new terminal ja enter. Kijoita terminaaliin `python -m venv venv`paina enter. Poista terminaali roskakorista ja ota Terminal  -> new terminal
 *  Kirjoita terminaaliin (tarkista, että rivin alussa lukee vihreällä venv) 
 *  rivillä lukee esim: (venv) PS C:\Users\HelinAnne\Documents\Github\Ohjelmasi> jatka riviä kirjoittamalla `pip install django` ja paina enter 
-*  Luo ohjelmistopuuhun kansiot: (tässä tapauksessa; kalenteri ja ohjelmasi. Uusi kansio löytyy projetin nimen(kokonaan isolla) vierestä.
+*  Luo ohjelmistopuuhun kansiot: (tässä tapauksessa; kalenteri ja ohjelmasi). Uusi kansio löytyy projetin nimen(kokonaan isolla) vierestä. Terminaali-ikkunassa ajetaan seuraavat kommennot, jolloin pääset sovelluskehitykset nettisivuille.
 django-admin startproject esim ohjelmasi
 python manage.py startapp esim kalenteri
 python manage.py migrate
