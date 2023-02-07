@@ -4,4 +4,9 @@
 
 *** Siirrymme polussa yhden tason ylemmäksi. Tässä projektissa 'ohjelmasi-kansioon'. 
 
-****  Tiedosto urls.py määritellään include toiminto, joka mahdollistaa  osoitteen toisiin URLconf 
+****  Tiedosto urls.py määritellään include toiminto, joka mahdollistaa  osoitteen toisiin URLconfin tiedostoihin. Djangon kohdatessa **include()**, se katkaisee siihen asti oauneen URL-osoitteen osan ja lähettää jäljellä olevan merkkijonon mukana tulevaan URLconfinin jatkoa varten. Ideana include() on helpottaa URL-osoitteiden liittämistä ja käyttöä.
+
+Tietokannan asetukset
+
+Ohjelmasi-kansion, settings.py tidostoa muokataan lisäämällä INSTALLED_APPiin 'django.contrib.ohjelmasi', sekä language_code = 'fi-fi'
+    
