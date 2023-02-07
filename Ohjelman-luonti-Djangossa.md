@@ -1,7 +1,10 @@
+## PROJEKTIN ALOITUS
 *  Loin uuden projektin Githubiin. Nimeksi tuli ohjelmasi. Tämän ohjelman tarkoituksena on auttaa asiakasta hallitsemaan omaa aikatauluaan.
 *  githubin kirjautumisen jälkeen otetaan uusi projekti: kirjoita projektin nimi, kerro tarkemmin mitä ohjelma tekee. Valitse Public, ADD a README File rastitetaan. Add .gitignoressa valitaan python (nuolesta) tai kirjoita py -> valikko aukee ja voit klikata vasemmalla hiirenkorvalla python ja valitse Greate repository.
 *  Siiryt automaattisesti githubin code-sivulle. Saat juuri luodun ohjelman (repository) auki valitsemalla Code-nappulaa ja valitsemalla Open with Github Desktop avaa ja ok. Tällöin siirryt näkymään, jossa valitset Open In Visual Studio Code.
 *  Ohjelma avautuu Visual Studio Codeen.
+
+## Vevin-luonti ja virtuaaliympäristön luonti
 
  Venv- luonti* * 
 
