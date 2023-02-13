@@ -8,5 +8,12 @@
 
 Tietokannan asetukset
 
-Ohjelmasi-kansion, settings.py tidostoa muokataan lisäämällä INSTALLED_APPiin 'django.contrib.ohjelmasi', sekä language_code = 'fi-fi'
+Ohjelmasi-kansion, settings.py tiedostoa muokataan; Debug = True sekä   lisäämällä  INSTALLED_APPiin 'kalenteri', sekä language_code = 'fi-fi', time_zone = 'UTC'
+
+urls-tiedostossa luodaan rekisteröinti (admin-tunnukset).
+
+Kyselysovelluksen muokkaaminen : meidän on kerrottava järjestelmänvalvojalle, että Questionobjekteilla on järjestelmänvalvojan käyttöliittymä. Voit tehdä tämän avaamalla tiedoston polls/admin.pyja muokkaamalla sitä tältä:
+
+polls/admin.py[¶](https://docs-djangoproject-com.translate.goog/en/4.1/intro/tutorial02/?_x_tr_sl=en&_x_tr_tl=fi&_x_tr_hl=fi&_x_tr_pto=sc#id6)
+
     
