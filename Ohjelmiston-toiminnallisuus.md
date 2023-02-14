@@ -12,7 +12,7 @@ Ohjelmasi-kansion, settings.py tiedostoa muokataan; Debug = True sekä   lisää
 
 urls-tiedostossa luodaan rekisteröinti (admin-tunnukset).
 
-Kyselysovelluksen muokkaaminen : meidän on kerrottava järjestelmänvalvojalle, että Questionobjekteilla on järjestelmänvalvojan käyttöliittymä. Voit tehdä tämän avaamalla tiedoston polls/admin.pyja muokkaamalla sitä tältä:
+Kyselysovelluksen muokkaaminen : meidän on kerrottava järjestelmänvalvojalle, että Questionobjekteilla on järjestelmänvalvojan käyttöliittymä. Voit tehdä tämän avaamalla tiedoston polls/admin.py ja muokkaamalla sitä tältä:
 
 polls/admin.py[¶](https://docs-djangoproject-com.translate.goog/en/4.1/intro/tutorial02/?_x_tr_sl=en&_x_tr_tl=fi&_x_tr_hl=fi&_x_tr_pto=sc#id6)
 
