@@ -23,5 +23,4 @@ python manage.py/runserver
 
 Paina Ctrl + hiiren vasenkorva, pääset Django-projektin aloitussivulle .
 
-
-
+django.core.urlresolvers --> django.urls import reverse (models/admin)
